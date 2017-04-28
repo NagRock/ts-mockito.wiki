@@ -4,10 +4,10 @@
 
 The most important thing, why **2.x** version breaks current API is to be more compatible with Java Mockito version of recording multiple behaviors and new capturing API.
 Issues:
-* (https://github.com/NagRock/ts-mockito/issues/12)
-* (https://github.com/NagRock/ts-mockito/issues/16)
-* (https://github.com/NagRock/ts-mockito/issues/19)
-* (https://github.com/NagRock/ts-mockito/issues/21)
+* https://github.com/NagRock/ts-mockito/issues/12
+* https://github.com/NagRock/ts-mockito/issues/16
+* https://github.com/NagRock/ts-mockito/issues/19
+* https://github.com/NagRock/ts-mockito/issues/21
 
 ### Recording multiple behaviors 
 
@@ -90,4 +90,4 @@ And replace captors API with new easier one.
 
 ### Thanks
 
-Thanks for all issue reporters! And special thanks for Michał Stocki (https://github.com/michalstocki) for long conversations about ts-mockito 2.x API version!
+Thanks for all issue reporters! And special thanks for [Michał Stocki](https://github.com/michalstocki) for long conversations about ts-mockito 2.x API version!
