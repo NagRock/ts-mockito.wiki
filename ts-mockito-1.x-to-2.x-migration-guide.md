@@ -17,7 +17,7 @@ In **2.x** version we can do it like in Java:
 ```
 when(mockedFoo.getBar(anyNumber())).thenReturn('one').thenReturn('two').thenReturn('three');
 
-// Or even easier:
+// Or even easier with short notation:
 when(mockedFoo.getBar(anyNumber())).thenReturn('one', 'two', 'three');
 ```
 
