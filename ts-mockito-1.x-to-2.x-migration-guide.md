@@ -36,7 +36,7 @@ foo.getBar(1); // three
 foo.getBar(1); // null - !!! no more defined values
 ```
 
-In **2.x** version last stubbing is more important and will be repeated infinity:
+In **2.x** version last stubbing is more important and will be repeated infinitely:
 ```
 when(mockedFoo.getBar(anyNumber())).thenReturn('one');
 when(mockedFoo.getBar(anyNumber()).thenReturn('two');
