@@ -2,7 +2,7 @@
 
 ## Reason (why?)
 
-The most important thing, why **2.x** version breaks current API is to be more compatible with Java Mockito version of recording multiple behaviors
+The most important thing, why **2.x** version breaks current API is to be more compatible with Java Mockito version of recording multiple behaviors and new capturing API.
 Issues:
 * (https://github.com/NagRock/ts-mockito/issues/12)
 * (https://github.com/NagRock/ts-mockito/issues/16)
