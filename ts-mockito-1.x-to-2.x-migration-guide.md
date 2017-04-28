@@ -75,13 +75,15 @@ const secondArgCaptor: Captor<number> = new Captor<number>();
 when(mockedFoo.sumTwoNumbers(anything(), anything())).thenCapture(firstArgCaptor, secondArgCaptor);
 ```
 
-In **2.x** version we can get arguments directly:
+In **2.x** version we can get arguments much easier:
 ```
 const mockedFoo:Foo = mock(Foo);
-const [firstArg, secondArg] = capture(mockedFoo.sumTwoNumbers).last(); // you can use last(), first(), second(), byCallIndex(3) etc.
+const [firstArg, secondArg] = capture(mockedFoo.sumTwoNumbers).last();
+// you can use last(), first(), second(), byCallIndex(3) etc.
 // firstArg and secondArg values are strongly typed!!!
 ```
 
 ### Summary
 
 As you can see, the only thing you got to change is to replace all multiline calls of stubbing into one, using fluent API. And if you want to get null after your values you got to define it as last one behavior.
+And replace captors API with new easier one.
