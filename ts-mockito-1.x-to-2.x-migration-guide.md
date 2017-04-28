@@ -47,6 +47,15 @@ const foo = instance(mockedFoo);
 foo.getBar(1); // three - last stubbing overrides previous ones!
 foo.getBar(1); // three
 foo.getBar(1); // three
+
+// But of course you can define multiple return values:
+when(mockedFoo.getBar(anyNumber())).thenReturn('one', 'two', 'three');
+
+const foo = instance(mockedFoo);
+
+foo.getBar(1); // one
+foo.getBar(1); // two
+foo.getBar(1); // three
 ```
 
 ### Summary
