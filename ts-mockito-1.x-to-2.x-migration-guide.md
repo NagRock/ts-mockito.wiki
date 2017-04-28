@@ -87,3 +87,7 @@ const [firstArg, secondArg] = capture(mockedFoo.sumTwoNumbers).last();
 
 As you can see, the only thing you got to change is to replace all multiline calls of stubbing into one, using fluent API. And if you want to get null after your values you got to define it as last one behavior.
 And replace captors API with new easier one.
+
+### Thanks
+
+Thanks for all issue reporters! And special thanks for Michał Stocki for long conversations about ts-mockito 2.x API version!
