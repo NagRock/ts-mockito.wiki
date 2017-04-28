@@ -48,3 +48,7 @@ foo.getBar(1); // three - last stubbing overrides previous ones!
 foo.getBar(1); // three
 foo.getBar(1); // three
 ```
+
+### Summary
+
+As you can see, the only thing you got to change is to replace all multiline calls of stubbing into one, using fluent API. And if you want to get null after your values you got to define it as last one behavior.
