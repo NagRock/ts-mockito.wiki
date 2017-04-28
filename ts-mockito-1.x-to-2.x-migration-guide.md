@@ -1,9 +1,10 @@
 # Breaking changes in 2.x version
 
-## Recording multiple behaviors 
+## Reason (why?)
 
-To be more compatible with Java Mockito version recording of multiple behaviors has been changed.
+The most important thing, why **2.x** version breaks current API is to be more compatible with Java Mockito version of recording multiple behaviors
 
+### Recording multiple behaviors 
 
 In **1.x** version to return multiple values one by one we had to do:
 ```
@@ -20,7 +21,7 @@ when(mockedFoo.getBar(anyNumber())).thenReturn('one').thenReturn('two').thenRetu
 when(mockedFoo.getBar(anyNumber())).thenReturn('one', 'two', 'three');
 ```
 
-## Last stubbing is more important
+### Last stubbing is more important
 Because in **1.x** version recording multiple has been separated to multiple `when` calls it was setting return values order. For example:
 ```
 when(mockedFoo.getBar(anyNumber())).thenReturn('one');
