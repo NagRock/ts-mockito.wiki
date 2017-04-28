@@ -78,7 +78,7 @@ when(mockedFoo.sumTwoNumbers(anything(), anything())).thenCapture(firstArgCaptor
 In **2.x** version we can get arguments directly:
 ```
 const mockedFoo:Foo = mock(Foo);
-const [firstArg, secondArg] = capture(mockedFoo.sumTwoNumbers).last();
+const [firstArg, secondArg] = capture(mockedFoo.sumTwoNumbers).last(); // you can use last(), first(), second(), byCallIndex(3) etc.
 // firstArg and secondArg values are strongly typed!!!
 ```
 
