@@ -65,6 +65,23 @@ foo.getBar(1); // two
 foo.getBar(1); // three
 ```
 
+### Capturing method arguments
+
+In **1.x** version we had to create `Captor` for all arguments, and pass it to `thenCapture` method
+```
+const mockedFoo:Foo = mock(Foo);
+const firstArgCaptor: Captor<number> = new Captor<number>();
+const secondArgCaptor: Captor<number> = new Captor<number>();
+when(mockedFoo.sumTwoNumbers(anything(), anything())).thenCapture(firstArgCaptor, secondArgCaptor);
+```
+
+In **2.x** version we can get arguments directly:
+```
+const mockedFoo:Foo = mock(Foo);
+const [firstArg, secondArg] = capture(mockedFoo.sumTwoNumbers).last();
+// firstArg and secondArg values are strongly typed!!!
+```
+
 ### Summary
 
 As you can see, the only thing you got to change is to replace all multiline calls of stubbing into one, using fluent API. And if you want to get null after your values you got to define it as last one behavior.
