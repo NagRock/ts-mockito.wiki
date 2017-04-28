@@ -90,4 +90,4 @@ And replace captors API with new easier one.
 
 ### Thanks
 
-Thanks for all issue reporters! And special thanks for Michał Stocki for long conversations about ts-mockito 2.x API version!
+Thanks for all issue reporters! And special thanks for Michał Stocki (https://github.com/michalstocki) for long conversations about ts-mockito 2.x API version!
